@@ -1,0 +1,30 @@
+station_id,station_name,latitude,longitude,Validation_Tier,Available_Depths,ERA5_Validation,SMAP_L4_Validation,best_missing,common_days,common_pct,Final_status,Selection_reason,High_bias_review
+AEEI4,Ames - Horticulture ISU-RDF,42.1067,-93.5848,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.35,366.0,100.0,Included,Meets 2020 common-date coverage threshold,True
+AHDI4,Ames - Hinds Farm,42.0628,-93.6188,Exclude,,No,No,100.0,,,Excluded,Excluded before annual coverage assessment,False
+AHTI4,Ames - Horticulture (Vineyard),42.1081,-93.586,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,366.0,100.0,Included,Meets 2020 common-date coverage threshold,False
+AKCI4,Ames - Kitchen Farm,41.9968,-93.7031,Exclude,"12in, 24in, 50in",swvl3 + swvl4,Yes,99.64,,,Excluded,Excluded before annual coverage assessment,False
+AMFI4,Ames - Finch Farm,42.0621,-93.6984,Exclude,"12in, 24in, 50in",swvl3 + swvl4,Yes,99.75,,,Excluded,Excluded before annual coverage assessment,False
+BNKI4,Bankston - Park Farm Winery (Vineyard),42.5175,-90.9142,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,366.0,100.0,Included,Meets 2020 common-date coverage threshold,False
+BOOI4,Ames - AEA ISU-RDF,42.0209,-93.7743,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,366.0,100.0,Included,Meets 2020 common-date coverage threshold,True
+CAMI4,Sutherland - Northwest ISU-RDF,42.9269,-95.5391,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,4.11,349.0,95.35519125683061,Included,Meets 2020 common-date coverage threshold,False
+CHAI4,Chariton - McNay ISU-RDF,40.9727,-93.4239,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,357.0,97.54098360655738,Included,Meets 2020 common-date coverage threshold,False
+CIRI4,Cedar Rapids,41.9114,-91.618,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,365.0,99.72677595628416,Included,Meets 2020 common-date coverage threshold,False
+CNAI4,Castana - Western ISU-RDF,42.0632,-95.8342,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.56,350.0,95.62841530054645,Included,Meets 2020 common-date coverage threshold,True
+CRFI4,Crawfordsville - Southeast ISU-RDF,41.1933,-91.4839,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,365.0,99.72677595628416,Included,Meets 2020 common-date coverage threshold,False
+CSII4,Inwood - Calico Skies Winery,43.3105,-96.5043,Tier 2,"12in, 24in, 50in",swvl3 + swvl4,Yes,18.22,366.0,100.0,Included,Meets 2020 common-date coverage threshold,False
+DOCI4,Jefferson - Deals Orchard,42.003,-94.433,Exclude,"12in, 24in, 50in",swvl3 + swvl4,Yes,74.02,,,Excluded,Excluded before annual coverage assessment,False
+DONI4,Doon,43.2988,-96.1875,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,0.0,0.0,Excluded,Below 95% common-date coverage in 2020,False
+FRUI4,Fruitland - Muscatine Island ISU-RDF,41.356,-91.136,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.99,16.0,4.371584699453552,Excluded,Below 95% common-date coverage in 2020,False
+GREI4,Greenfield - Neely Kinyon ISU-RDF,41.2801,-94.4492,Tier 2,"12in, 24in, 50in",swvl3 + swvl4,Yes,6.69,0.0,0.0,Excluded,Below 95% common-date coverage in 2020,False
+GVNI4,Glenwood - Blackwing Vineyard,41.0441,-95.7749,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,366.0,100.0,Included,Meets 2020 common-date coverage threshold,False
+KNAI4,Kanawha,42.9157,-93.7918,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.53,366.0,100.0,Included,Meets 2020 common-date coverage threshold,False
+MCSI4,Marcus,42.667,-95.8038,Tier 3,"12in, 24in, 50in",swvl3 + swvl4,Yes,20.52,,,Excluded,Excluded before annual coverage assessment,False
+NASI4,Nashua - Northeast ISU-RDF,42.9381,-92.5702,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,366.0,100.0,Included,Meets 2020 common-date coverage threshold,False
+NWLI4,Newell - Allee ISU-RDF,42.5896,-95.0127,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,366.0,100.0,Included,Meets 2020 common-date coverage threshold,False
+OKLI4,Lewis - Armstrong ISU-RDF,41.3127,-95.1732,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,366.0,100.0,Included,Meets 2020 common-date coverage threshold,False
+OSTI4,Oskaloosa - Tassel Ridge (Vineyard),41.3158,-92.6485,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.0,214.0,58.46994535519126,Excluded,Below 95% common-date coverage in 2020,False
+REFI4,Adel,41.5945,-94.1254,Exclude,,No,No,,,,Excluded,Excluded before annual coverage assessment,False
+SBEI4,CFE - Ocheyedan,43.3651,-95.6427,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.39,366.0,100.0,Included,Meets 2020 common-date coverage threshold,False
+TPOI4,Masonville - Timeless Prairie Orchard,42.3852,-91.6771,Tier 2,"12in, 24in",swvl3,Yes,10.19,291.0,79.50819672131148,Excluded,Below 95% common-date coverage in 2020,False
+WMNI4,Wellman,41.4754,-91.8668,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,1.77,365.0,99.72677595628416,Included,Meets 2020 common-date coverage threshold,False
+WTPI4,West Point,40.7641,-91.4196,Tier 1,"12in, 24in, 50in",swvl3 + swvl4,Yes,0.15,364.0,99.4535519125683,Included,Meets 2020 common-date coverage threshold,False
