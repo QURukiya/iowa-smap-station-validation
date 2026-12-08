@@ -1,7 +1,6 @@
 # Soil moisture agreement and spatial interpolation in Iowa
 
-**Quazi Umme Rukiya · University of Iowa · SEES 3520 final project**
-
+**Quazi Umme Rukiya · University of Iowa**
 I compared NASA SMAP root-zone soil moisture with Iowa State University sensors at 12 and 24 inches, then tested how well station measurements could predict soil moisture at held-out locations. Screening records from 2020–2025 yielded **18 stations on 322 shared days in 2020**, or 5,796 station-days at each depth.
 
 ## Building a comparable station network
